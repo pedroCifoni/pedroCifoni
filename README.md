@@ -2,7 +2,7 @@
 
 **Full Stack Developer · Building with AI · Fortaleza, Brazil**
 
-Full stack developer intern at Camed Saúde, shipping and maintaining production systems in healthcare. I use AI to build developer tools and to speed up how I design, review and ship software.
+Full stack developer at Camed Saúde, shipping and maintaining production systems in healthcare. I use AI to build developer tools and to speed up how I design, review and ship software.
 
 ## About
 
